@@ -6,13 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ## 📊 Upload Dashboard
 
-🚀 **Total Uploaded:** **227**
+🚀 **Total Uploaded:** **228**
 
 🟢 **Easy (58)**
 
 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜
 
-🟡 **Medium (117)**
+🟡 **Medium (118)**
 
 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜
 
@@ -26,9 +26,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ✔ Subsequence After One Replacement
 ✔ Shortest Path With At Most K Consecutive Identical Characters
+✔ Minimum Lights To Illuminate A Road
 ✔ Create Grid With Exactly One Path
 ✔ Maximum Number Of Items From Sale Ii
-✔ Maximum Number Of Items From Sale I
 
 ---
 
@@ -36,9 +36,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 📂 Repository : **LeetCode Solutions**
 
-🧩 Problems Uploaded : **227**
+🧩 Problems Uploaded : **228**
 
-📅 Last Updated : **27 Dec 2026**
+📅 Last Updated : **28 Dec 2026**
 
 🤖 Auto Synced using **LeetHub v2**
 
