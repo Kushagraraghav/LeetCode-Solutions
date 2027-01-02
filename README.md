@@ -6,9 +6,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ## 📊 Upload Dashboard
 
-🚀 **Total Uploaded:** **232**
+🚀 **Total Uploaded:** **233**
 
-🟢 **Easy (61)**
+🟢 **Easy (62)**
 
 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜
 
@@ -36,9 +36,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 📂 Repository : **LeetCode Solutions**
 
-🧩 Problems Uploaded : **232**
+🧩 Problems Uploaded : **233**
 
-📅 Last Updated : **01 Jan 2027**
+📅 Last Updated : **02 Jan 2027**
 
 🤖 Auto Synced using **LeetHub v2**
 
